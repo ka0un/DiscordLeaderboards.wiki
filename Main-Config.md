@@ -1,14 +1,13 @@
-# Discord Leaderboards Plugin Configuration FREE VERSION
-Github https://github.com/KASUNHapangama/DiscordLeaderboards
-Discord https://dsc.gg/sundevs | KASUN#8771
+**Discord Leaderboards Plugin Configuration FREE VERSION**
+**Discord https://dsc.gg/sundevs | KASUN#8771**
 
-#STORAGE SETTINGS (H2) (MYSQL)
+# STORAGE SETTINGS (H2) (MYSQL)
 Available Options
 Local Databases - H2 (Default)
 Remote Databases - MYSQL (Beta - Under Development)
-###storage-method: 'h2'
+storage-method: 'h2'
 
-#Remote Mysql Database Settings
+# Remote Mysql Database Settings
 you don't have to change anything if you are using H2
 adderss must contain port eg:- localhost:3306
 address: 'localhost'
@@ -17,16 +16,16 @@ username: 'root'
 password: ''
 remote databases may case lag depends on connection delay
 
-#Main Settings
+# Main Settings
 
-###scheduledelaymins: 5
+### scheduledelaymins: 5
 
 Delay between schedule check
 Default 5
 High Delay = Low Cpu Usage
 Low Delay = High Accenture Timings
 
-###leaderboards:
+### leaderboards:
   - 'example'
 
 you have to list leaderboard name (filename) here for load them
@@ -34,7 +33,7 @@ you can disable the leaderboard by removing them from this list
 all leaderboard configs must be inside the leaderboards folder
 and must follow default template as example leaderboard
 
-#Default Settings
+# Default Settings
 
 You can change these values for each leaderboard in their own
 config file witch you can find inside leaderboards folder
@@ -51,7 +50,7 @@ embed-image: '-'
 embed-thumbnail: '-'
 
 
-#Debug Settings
+# Debug Settings
 Reserved for Plugin Developer, Do not Change Anything Here
 It May Break Your Plugin
 pluginversion: "0.1.2"
