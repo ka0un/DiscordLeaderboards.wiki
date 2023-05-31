@@ -1,5 +1,5 @@
-*Discord Leaderboards Plugin Configuration FREE VERSION
-*Discord https://dsc.gg/sundevs | KASUN#8771
+## Discord Leaderboards Plugin Configuration FREE VERSION
+## Discord https://dsc.gg/sundevs | KASUN#8771
 
 ### Storage Settings (H2) (MYSQL)
 ---
