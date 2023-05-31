@@ -1,5 +1,5 @@
-*Discord Leaderboards Plugin Configuration FREE VERSION**
-*Discord https://dsc.gg/sundevs | KASUN#8771**
+*Discord Leaderboards Plugin Configuration FREE VERSION
+*Discord https://dsc.gg/sundevs | KASUN#8771
 
 ### Storage Settings (H2) (MYSQL)
 
@@ -37,7 +37,7 @@ and must follow default template as example leaderboard
 
 ### Default Settings
 
-* You can change these values for each leaderboard in their own config file witch you can find inside leaderboards folder
+You can change these values for each leaderboard in their own config file witch you can find inside leaderboards folder
 
 * webhook-url: '-'  #Required !!!**
 * webhook-avatar-url: 'https://cdn.discordapp.com/attachments/1074520108514431026/1104804320349802596/Board_3.png'**
@@ -53,8 +53,8 @@ and must follow default template as example leaderboard
 
 ### Debug Settings
 
-* Reserved for Plugin Developer, Do not Change Anything Here
-* It May Break Your Plugin
+Reserved for Plugin Developer, Do not Change Anything Here
+It May Break Your Plugin
 
 **pluginversion: "0.1.2"**
 **firsttime: true**
