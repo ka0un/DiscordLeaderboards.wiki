@@ -1,8 +1,6 @@
-===================================
- Discord Leaderboards
- Config Version 0.1.2
- Leaderboard Config
-===================================
+**Discord Leaderboards | Config Version 0.1.2 | Leaderboard Config**
+---
+
 
 ### name: example
 * Required
