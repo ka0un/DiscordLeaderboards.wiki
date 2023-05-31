@@ -1,7 +1,7 @@
 *Discord Leaderboards Plugin Configuration FREE VERSION**
 *Discord https://dsc.gg/sundevs | KASUN#8771**
 
-### STORAGE SETTINGS (H2) (MYSQL)
+### Storage Settings (H2) (MYSQL)
 
 * Available Options
 * Local Databases - H2 (Default)
