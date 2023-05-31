@@ -2,6 +2,7 @@
 *Discord https://dsc.gg/sundevs | KASUN#8771
 
 ### Storage Settings (H2) (MYSQL)
+---
 
 * Available Options
 * Local Databases - H2 (Default)
@@ -9,6 +10,7 @@
 * storage-method: 'h2'
 
 ### Remote Mysql Database Settings
+---
 
 * you don't have to change anything if you are using H2
 * address must contain port eg:- localhost:3306
@@ -19,6 +21,7 @@
 * remote databases may case lag depends on connection delay
 
 ### Main Settings
+---
 
 **scheduledelaymins: 5**
 
@@ -36,6 +39,7 @@ all leaderboard configs must be inside the leaderboards folder
 and must follow default template as example leaderboard
 
 ### Default Settings
+---
 
 You can change these values for each leaderboard in their own config file witch you can find inside leaderboards folder
 
@@ -52,6 +56,7 @@ You can change these values for each leaderboard in their own config file witch 
 
 
 ### Debug Settings
+---
 
 Reserved for Plugin Developer, Do not Change Anything Here
 It May Break Your Plugin
