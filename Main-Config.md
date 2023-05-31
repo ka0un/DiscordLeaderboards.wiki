@@ -30,10 +30,10 @@
 **leaderboards:**
   **- 'example'**
 
-* you have to list leaderboard name (filename) here for load them
-* you can disable the leaderboard by removing them from this list
-* all leaderboard configs must be inside the leaderboards folder
-* and must follow default template as example leaderboard
+you have to list leaderboard name (filename) here for load them
+you can disable the leaderboard by removing them from this list
+all leaderboard configs must be inside the leaderboards folder
+and must follow default template as example leaderboard
 
 ### Default Settings
 
